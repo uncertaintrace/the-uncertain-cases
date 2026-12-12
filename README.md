@@ -1,0 +1,17 @@
+![The Uncertain](assets/banner.png)
+
+# The Uncertain
+
+We trace stolen crypto on-chain and publish what we find: every wallet, every hop, every transaction ID.
+
+## Cases
+
+| Case | Date | Target | Chain | Loss | Status | Report |
+|---|---|---|---|---|---|---|
+| [#001](cases/001-hylo/) | 2026-12-11 | Hylo | Solana → Ethereum | ~$9.86M | Open | [PDF](cases/001-hylo/Case-001-Hylo-Exploit.pdf) |
+
+## How we work
+
+- Every claim is labeled. **Verified** means checked on-chain, with a transaction ID anyone can look up. **Inferred** means a strong pattern that isn't proven. **Press** means reported by the project or the news.
+- We follow wallets and money only. We don't name, dox or contact suspects. Identity leads go to exchanges, security responders and law enforcement.
+- If you spot an error, open an issue with the transaction ID and we'll correct the report.
