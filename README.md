@@ -9,6 +9,7 @@ We trace stolen crypto on-chain and publish what we find: every wallet, every ho
 | Case | Date | Target | Chain | Loss | Status | Report |
 |---|---|---|---|---|---|---|
 | [#001](cases/001-hylo/) | 2026-12-11 | Hylo | Solana → Ethereum | ~$9.86M | Open | [PDF](cases/001-hylo/Case-001-Hylo-Exploit.pdf) |
+| [#002](cases/002-ledger-drains/) | 2026-12-11/12 | Ledger signing flaw | Bitcoin, Kaspa | 38,933 BTC NFT outputs; ~$36.6M KAS in "rescue" vault | Open | [PDF](cases/002-ledger-drains/Case-002-Ledger-Drains.pdf) |
 
 ## How we work
 
