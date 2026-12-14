@@ -83,3 +83,29 @@ For reference, a normally-traded token's FDV-to-liquidity ratio is in the low te
 
 ---
 *Sources: on-chain BSC data; DexScreener and GeckoTerminal public APIs; public posts by @zachxbt and other analysts (Dec 2026). The Uncertain publishes money-flow and market-structure analysis only; we refer any identity leads privately to the relevant exchanges and authorities.*
+
+---
+
+## 8. How the price actually moves (low-float mechanics)
+The "price" of a token is just the last trade in its deepest pool. When almost no supply is in that pool, the price is cheap to move and easy to defend:
+
+- **Thin float = huge price swings.** With ~$250K in the main pool, a ~$25K buy can move the price ~10% (constant-product math: price impact ≈ trade size ÷ pool size). So a controller spends little to paint any price they want.
+- **FDV is multiplied, not earned.** FDV = last price × total supply. Push the price up on the sliver that trades, and the 10B supply multiplies it into "billions" — even though no one could ever sell the supply at that price.
+- **Wash trading makes it look alive.** Bots buy and sell to themselves (see §3), so charts show volume and "trending" without real demand.
+- **The dump.** Insiders holding ~all the supply sell into whatever real buyers arrive (CEX listings bring them). Because real liquidity is tiny, the first serious selling collapses the price. Early retail buyers are the exit liquidity.
+- **Why there's no "safe entry."** There is no market-set floor. The controllers choose the price until they decide to exit; then it falls toward the real liquidity, which is a rounding error versus the FDV.
+
+**Rule of thumb:** compare **FDV ÷ real on-chain liquidity**. Healthy tokens sit in the low tens. $BTW ≈ 776,000×. $PIEVERSE ≈ 3,600,000×. Anything in the thousands-plus is a paper valuation.
+
+## 9. Historical echoes (public, documented — figures approximate)
+Low-float / pump-and-dump collapses are a recurring pattern. A few widely-reported cases, for context (PRESS, not our own measurement):
+
+| Token | When | What happened (reported) |
+|---|---|---|
+| **SQUID** (Squid Game) | 2021 | Honeypot: buyers couldn't sell. Price spiked toward ~$2,860 then crashed to ~$0; ~$3M+ taken. |
+| **$HAWK** ("Hawk Tuah") | Dec 2024 | Celebrity launch, low float; spiked to a reported ~$490M mcap then fell ~90%+ within hours; sniper/insider allegations. |
+| **$LIBRA** (Argentina) | Feb 2025 | Launched to a multi-billion FDV on thin float, insiders reportedly pulled liquidity, collapsed within hours (~$100M+ in losses). |
+
+The shared DNA: a tiny real float, an inflated headline valuation, manufactured hype/volume, and insiders exiting into retail. $BTW and $PIEVERSE show the same structure *before* the final leg.
+
+> We will add more named examples with verified on-chain figures on request. We report public money-flow and market-structure facts; we do not name private individuals or give financial advice.
