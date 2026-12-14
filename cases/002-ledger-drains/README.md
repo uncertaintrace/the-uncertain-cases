@@ -24,6 +24,20 @@ Older versions of some Ledger apps produced slightly biased signature nonces. Af
 
 ![Proof](images/proof.png)
 
+## Update: Dec 14, 2026
+
+**Drainer 01 cashed out to an exchange.** On Dec 13, drainer 01 sent **0.51245 BTC** (tx `2a5248eb31433e408d31c95c000ce05decae55c05d27a7719f90c2eb61be8a5c`) through a chain of 5 one-time addresses in about 90 minutes. It landed at `1GS1J6AdueCgr3wBit8Y5V1bj8xNMEE6d9` (tx `6567f7b5cde1336c29054ded8e05cbcbc17f02fec8451b2996749475f41547a9`), which was then swept into a large exchange wallet. WalletExplorer clusters both addresses as **Huobi/HTX**, so this looks like an **HTX deposit address** (inferred).
+
+**Drainer 02 is still selling.** 169 more marketplace trades. Its sale money (`bc1p20exmjwdm3ts8x53gcws6qpn7ttk99nrcg87mzt7yjnw9cxd03vsn20huu`) sent 0.5 BTC and 0.06 BTC to two unlabeled services, and 0.399 BTC to `bc1qeh6gdsq08l2lq554lq76dxzzctkuagmc68n6zj` (unspent).
+
+**The "rescue" has returned nothing to owners yet.** unlost.money's Kaspa vault still holds 1,591,076,409 KAS. Its Bitcoin custody `bc1q73epnz7qwq644v6vpk47u46dpwke7l24fexu70` holds 1.106 BTC swept from ~31 Taproot wallets on Dec 11. Neither has any outgoing transactions. They say verification is in progress.
+
+**First return, from a mining pool.** The attacker spent many inscriptions as miner fees. The coinbase of block 979702 sent 0.034913 BTC to unlost.money's custody (tx `826b87067ddd9df230482a7bd5cd684346b921a7df8772e359570cca4d41a897`), reported as SpiderPool returning 670 inscriptions.
+
+**Unexplained.** Drainer 02 sent 21 inscriptions to unlost.money's custody in a tx tagged "SATFLOW" (tx `6678e6e4c5fa7f0ac38b6c2c7b875e128ddb050a54174db7f78ea225cfa80a16`).
+
+**How much plain BTC was taken?** The 11 drainers took **0.3765 BTC** of plain bitcoin directly; the rest of the value is NFTs, runes and sale proceeds. Larger public estimates (~11.5 BTC) probably measure something different. We could not find addresses for them.
+
 ## If you use a Ledger
 
 - Update the affected app **and** move your funds to a brand-new address.
